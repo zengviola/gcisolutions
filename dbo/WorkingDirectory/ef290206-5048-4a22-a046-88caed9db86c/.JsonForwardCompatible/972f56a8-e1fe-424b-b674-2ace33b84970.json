@@ -1,0 +1,27 @@
+[
+  {
+    "_META_": true,
+    "_VERSION_": "",
+    "ObjectName": "novus_stow",
+    "ObjectTypeID": "TableProfile",
+    "ObjectTypeDisplayName": "TableProfile",
+    "ObjectVersion": "17.2.0000",
+    "ResourceUUIDs": [],
+    "ChildObjectUUIDs": [
+      "533c675f-6a6a-44ff-be3e-a234ab0739f4",
+      "9b84f2aa-1eb1-407e-8f63-8deee49d3b50",
+      "8a20bdac-c951-4d3f-b298-87153f34d5b7"
+    ]
+  },
+  {
+    "_VERSION_": "17.2.0000",
+    "Name": "novus_stow",
+    "TableName": "stg__vw_novus_stow",
+    "Scopes": "Sorts",
+    "QuickMode": false,
+    "NoLockMode": false,
+    "FilterSortTextMode": false,
+    "FiltersScript": "",
+    "SortsScript": ""
+  }
+]

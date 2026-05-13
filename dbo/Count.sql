@@ -1,0 +1,22 @@
+-- select count (*) from rpt__vw_novus_wp16_wo_summary
+-- select count (*) from dwh__vw_novus_wp16_wo_summary
+-- select count (*) from  dwh__vw_novus_workorder_details
+-- select count (*) from  dwh__vw_novus_stow_details
+-- select count (*)   
+--   FROM
+--     dwh__vw_novus_workorder_details AS wo
+--     FULL OUTER JOIN dwh__vw_novus_stow_details AS stow ON wo.novus_wo_id = stow.novus_wo_id
+--     LEFT JOIN dbo.novus_workorder_task AS wo_task ON wo.novus_wo_id = wo_task.work_order_id
+--     --LEFT JOIN dbo.novus_workorder_item AS wo_item
+--     --    ON core.work_order_id = wo_item.work_order_id
+--     LEFT JOIN dbo.novus_stow_item AS stow_item ON stow.wo_subcon_tow_id = stow_item.wo_subcon_tow_id
+--     --AND tow_status <> 'CLAIM_DISPUTED'
+--     ----RCTI Generated means we paid the subcontractors
+--     --AND tow_status IN ('RCTI_GENERATED', 'RCTI_PROCESSED', 'WCR_Processed')
+--     LEFT JOIN dbo.novus_stow_custom_field AS stow_custom_field ON stow.wo_subcon_tow_id = stow_custom_field.wo_subcon_tow_id
+--     AND stow_custom_field.field_name = 'COGC WORK ORDER NUMBER'
+--     ---- Don't Use stow_item.sor_item_buy_id due to Null in stow_item;
+--     LEFT JOIN dbo.novus_ods_rate_map AS rate_mapping ON stow_item.buy_item_code = rate_mapping.buy_item_id
+-- --     LEFT JOIN dbo.novus_form_header AS form_header ON stow.gcis_stow_number = form_header.source_system_reference
+-- -- select count (*) from stg__vw_novus_workorder
+
