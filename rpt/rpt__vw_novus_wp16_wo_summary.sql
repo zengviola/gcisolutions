@@ -4,7 +4,8 @@
 
 CREATE OR ALTER VIEW [rpt].[rpt__vw_novus_wp16_wo_summary]
 AS
-WITH joined AS (
+WITH 
+joined AS (
     SELECT
         fact.novus_wo_id,
         TRY_CONVERT(int, client_status.client_status_no) AS client_status_no_num,  -- numeric for ordering
@@ -77,7 +78,7 @@ SELECT
     labour_activity.WorkPackageCategory
 
 -- Grain: one row per WO × STOW. A single WO can have multiple STOWs (e.g. multiple BOQ items),
--- so multiple rows per novus_wo_id are expected and intentional.
+-- so multiple rows per novus_wo_id are expected.
 FROM [dwh].[dwh__vw_novus_wo_stow] AS fact
 LEFT JOIN dwh__vw_novus_dim_labour_activity AS labour_activity ON fact.labour_activity_type = labour_activity.LabourActivityCode
 LEFT JOIN novus_dim_client_status_stow_status_mapping AS client_status

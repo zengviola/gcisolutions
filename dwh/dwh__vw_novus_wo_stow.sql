@@ -1,5 +1,5 @@
 /* ================================================================
-    Used to create rpt__vw_novus_jeopardy
+    Used to create rpt__vw_novus_jeopardy|rpt__vw_novus_wp16_wo_summary
 ================================================================ */
 CREATE OR ALTER  VIEW [dwh].[dwh__vw_novus_wo_stow]
 AS
